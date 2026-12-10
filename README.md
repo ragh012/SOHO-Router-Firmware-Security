@@ -70,9 +70,11 @@ AI assistance was used during development, alongside experimental testing and ev
 
 ## Project Status
 
-- Academic project: Completed in November 2026.
-- Public repository: Documentation in progress.
-- Redacted report, supporting materials and selected utilities will be added following review and approval.
+The academic project was completed in November 2026.
+
+This repository serves as a public academic portfolio presenting the project overview, research methodology, experimental observations and individual contributions.
+
+Additional supporting documentation, a suitably redacted academic report and selected AI-assisted security analysis utilities are being progressively organised for public release, subject to academic approval and security considerations.
 
 ## Ethical Considerations
 
